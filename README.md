@@ -49,8 +49,3 @@ A hobby operating system I'm building one milestone at a time, with a document f
 - Make-based build with QEMU and GDB debugging; next up are the GDT, interrupts and paging
 
 ---
-
-## 📈 GitHub Stats
-
-![Ayush's GitHub stats](https://github-readme-stats.vercel.app/api?username=Skiddle2306&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Skiddle2306&layout=compact&hide_border=true)
